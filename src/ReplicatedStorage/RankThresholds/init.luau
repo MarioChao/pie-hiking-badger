@@ -45,4 +45,4 @@ type RankThresholds = {
 
 ---------- Return module ----------
 
-return require(92766250045902) :: RankThresholds
+return require(script:WaitForChild("RankThresholdsServer")) :: RankThresholds

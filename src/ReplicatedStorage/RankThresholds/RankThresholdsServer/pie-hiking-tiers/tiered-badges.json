@@ -1,0 +1,842 @@
+[
+    {
+        "badgeId": "2124804350",
+        "placeId": "5475056496",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "[FS] Novice Pie Hiker",
+        "gameName": "Frozen Soul [DG]",
+        "creator": "@VerticalAscent"
+    },
+    {
+        "badgeId": "2124874992",
+        "placeId": "5475056496",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "[FS] Intermediary Pie Hiker",
+        "gameName": "Frozen Soul [DG]",
+        "creator": "@VerticalAscent"
+    },
+    {
+        "badgeId": "2126097921",
+        "placeId": "5475056496",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "[FS] Certified Pie Hiker",
+        "gameName": "Frozen Soul [DG]",
+        "creator": "@VerticalAscent"
+    },
+    {
+        "badgeId": "2373979332798747",
+        "placeId": "14107732720",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "obligatory pie badge",
+        "gameName": "late july, midsummer",
+        "creator": "fish supporters and fans"
+    },
+    {
+        "badgeId": "447375146193187",
+        "placeId": "16124983043",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "[PHDT] Ungainly Uplifts",
+        "gameName": "Pie Hiking Difficulty Test",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "4492276884984762",
+        "placeId": "16124983043",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "[PHDT] Serene Station in the Sky",
+        "gameName": "Pie Hiking Difficulty Test",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "3099629539280325",
+        "placeId": "16124983043",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "[PHDT] Contrasting Climb",
+        "gameName": "Pie Hiking Difficulty Test",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "2043554942060753",
+        "placeId": "16656728068",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "PIEHIKER",
+        "gameName": "RIFTHIKER: CHRONO - Synchronizität",
+        "creator": "Bluesteel Integrated"
+    },
+    {
+        "badgeId": "3152652624960997",
+        "placeId": "89806348772377",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "a reflective win",
+        "gameName": "spring dreaming",
+        "creator": "@trollface2817"
+    },
+    {
+        "badgeId": "1149275490298835",
+        "placeId": "16549530059",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Certified, Licensed and Graduated",
+        "gameName": "POSTMORTEM",
+        "creator": "ÆTERNUM*"
+    },
+    {
+        "badgeId": "3907056582376603",
+        "placeId": "80312485287504",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "The Hiker",
+        "gameName": "GAZING FOR THE STARS",
+        "creator": "@ogiogi2013newaccaunt"
+    },
+    {
+        "badgeId": "2912620382588170",
+        "placeId": "18782245379",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Beginner Pie Hiker!",
+        "gameName": "A branch inside your dreams (shelved)",
+        "creator": "@mail120812"
+    },
+    {
+        "badgeId": "1448394959137766",
+        "placeId": "18782245379",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Intermediate Pie Hiker",
+        "gameName": "A branch inside your dreams (shelved)",
+        "creator": "@mail120812"
+    },
+    {
+        "badgeId": "2414923560078569",
+        "placeId": "18782245379",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Advanced Pie Hiker",
+        "gameName": "A branch inside your dreams (shelved)",
+        "creator": "@mail120812"
+    },
+    {
+        "badgeId": "4263929459062756",
+        "placeId": "111044298492786",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Obligatory Pie Badge",
+        "gameName": "Jerry's Dream Job",
+        "creator": "@sinfoh"
+    },
+    {
+        "badgeId": "590052879935884",
+        "placeId": "111044298492786",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Pie Hiking Connoisseur",
+        "gameName": "Jerry's Dream Job",
+        "creator": "@sinfoh"
+    },
+    {
+        "badgeId": "3535125690325019",
+        "placeId": "123210162111817",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Blueberry PI",
+        "gameName": "Isolarium",
+        "creator": "@NaelRosa1"
+    },
+    {
+        "badgeId": "1882003387076686",
+        "placeId": "123210162111817",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "Master of PI",
+        "gameName": "Isolarium",
+        "creator": "@NaelRosa1"
+    },
+    {
+        "badgeId": "4234692773362308",
+        "placeId": "15246203989",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Delectable Ascent",
+        "gameName": "I, BENUMBED YET MINDFUL",
+        "creator": "Nexus's Nexus"
+    },
+    {
+        "badgeId": "2146451319",
+        "placeId": "9678077803",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Willful",
+        "gameName": "Displacement and Destination",
+        "creator": "@Surashune"
+    },
+    {
+        "badgeId": "3457781337712346",
+        "placeId": "18143556729",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "contractually obliged pie hike badge",
+        "gameName": "these dreams which i have never dreamt before",
+        "creator": "xcell's awesome saturday"
+    },
+    {
+        "badgeId": "2146815184",
+        "placeId": "12117889379",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Heart-beat, Heart-beat, Heart-beat, Heart.",
+        "gameName": "> home",
+        "creator": "> home"
+    },
+    {
+        "badgeId": "159882710904665",
+        "placeId": "12117889379",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "4",
+        "badgeName": "Reach the sky [SUPER BONUS]",
+        "gameName": "> home",
+        "creator": "> home"
+    },
+    {
+        "badgeId": "2128018858",
+        "placeId": "10295961938",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Pie Hikers Fever Dream",
+        "gameName": "Dreamspheres",
+        "creator": "Dreamspheres"
+    },
+    {
+        "badgeId": "406333155724159",
+        "placeId": "77570416953336",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "obligatory pi hiking badge",
+        "gameName": "april fools arg 2",
+        "creator": "@pugnaciouzpinapple"
+    },
+    {
+        "badgeId": "675556905376007",
+        "placeId": "14708635480",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Rethinking the Beginning",
+        "gameName": "The Qoppa Epistles",
+        "creator": "Ξ Αρχιτέκτονες"
+    },
+    {
+        "badgeId": "1506765032975271",
+        "placeId": "14255305022",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "pie enthusiast",
+        "gameName": "STATION",
+        "creator": "@w1ode"
+    },
+    {
+        "badgeId": "2153998975",
+        "placeId": "10610597812",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Pastries Through Hell",
+        "gameName": "Pie (hypnasail)",
+        "creator": "@hypasnail"
+    },
+    {
+        "badgeId": "2126028317",
+        "placeId": "9422644141",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Nomenclature",
+        "gameName": "pie video game",
+        "creator": "@Cyn_clical"
+    },
+    {
+        "badgeId": "3962996141777733",
+        "placeId": "131899353865428",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "What Listening to Music Feels Like",
+        "gameName": "Pie Hiking Rhythm Hell",
+        "creator": "@yemlow"
+    },
+    {
+        "badgeId": "398585064039106",
+        "placeId": "16128905272",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "Back Towards the Music",
+        "gameName": "A Delicate Dishware's Delightful Daydream",
+        "creator": "@yemlow"
+    },
+    {
+        "badgeId": "3639745985729293",
+        "placeId": "16128905272",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "4",
+        "badgeName": "Reparations for my Aspirations",
+        "gameName": "A Delicate Dishware's Delightful Daydream",
+        "creator": "@yemlow"
+    },
+    {
+        "badgeId": "3746604785699388",
+        "placeId": "91601407732579",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "4",
+        "badgeName": "Pie Liker",
+        "gameName": "Pie Hiker's Reverie",
+        "creator": "@yemlow"
+    },
+    {
+        "badgeId": "899543761670821",
+        "placeId": "75672742138460",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "Reached Nashatra",
+        "gameName": "Pie Hike To Nashatra Bealdhild",
+        "creator": "@Rereanisa"
+    },
+    {
+        "badgeId": "1840293248055248",
+        "placeId": "92969991461691",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "[PDC] Tutorial!",
+        "gameName": "Pie Difficulty Chart",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "789814114821364",
+        "placeId": "92969991461691",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "[PDC] Easy!",
+        "gameName": "Pie Difficulty Chart",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "3253708757579534",
+        "placeId": "92969991461691",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "[PDC] Medium!",
+        "gameName": "Pie Difficulty Chart",
+        "creator": "Dreams About Limitless Infinity Twaai"
+    },
+    {
+        "badgeId": "762842082907600",
+        "placeId": "15582818545",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Professional pie hiker",
+        "gameName": "Virtual Pie Hike Training",
+        "creator": "@Gagulik2021"
+    },
+    {
+        "badgeId": "1733818730683290",
+        "placeId": "17580561507",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "YOU'RE WINNER",
+        "gameName": "PIE HIKE IN GIANT M.C. DONALDS",
+        "creator": "Pi-ductions"
+    },
+    {
+        "badgeId": "4009381063613401",
+        "placeId": "17423836078",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Late",
+        "gameName": "Pie Hike - Santa's Winter Stronghold (2006)",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "161350351813850",
+        "placeId": "17422803159",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "A Broken Legacy, A Tale of Tragedy",
+        "gameName": "Pie Hike - Iron Tower (2008)",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "919301922260620",
+        "placeId": "17375828301",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "John, Loved of Muses",
+        "gameName": "Pie Hike - Sword Fights on the Heights IV (2012)",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "527067993954229",
+        "placeId": "17342320305",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Beyond Boundary",
+        "gameName": "Pie Hike - Lumber Tycoon (2008)",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "2266853619422612",
+        "placeId": "17293971450",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Hiking in Stride",
+        "gameName": "Pie Hike - Mountain Test",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "3413930070767912",
+        "placeId": "18856682297",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Finished the Pie Hiking Course 1",
+        "gameName": "Pie Hiking Game (Angry_bird)",
+        "creator": "@Angry_bird055"
+    },
+    {
+        "badgeId": "2675593698431392",
+        "placeId": "129586111577342",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "You Hiked up the Mountain!",
+        "gameName": "Pie Hiking Game",
+        "creator": "@jaeger1227"
+    },
+    {
+        "badgeId": "1918626860534917",
+        "placeId": "129586111577342",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "You beat the Cliff of Marine Breeze!!!",
+        "gameName": "Pie Hiking Game",
+        "creator": "@jaeger1227"
+    },
+    {
+        "badgeId": "2338962808630902",
+        "placeId": "129586111577342",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "You beat Ultimate!!!!",
+        "gameName": "Pie Hiking Game",
+        "creator": "@jaeger1227"
+    },
+    {
+        "badgeId": "3709560910015481",
+        "placeId": "129586111577342",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "Journey Within The Grasp of The Abyss",
+        "gameName": "Pie Hiking Game",
+        "creator": "@jaeger1227"
+    },
+    {
+        "badgeId": "1372452781868668",
+        "placeId": "129586111577342",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "You beat the Pie Hike of Difficulty Chart!",
+        "gameName": "Pie Hiking Game",
+        "creator": "@jaeger1227"
+    },
+    {
+        "badgeId": "1481701029621772",
+        "placeId": "74215688413234",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "How To Pie Hike 101",
+        "gameName": "Kirby's Pie Hike to Heaven",
+        "creator": "@kerbeyuo"
+    },
+    {
+        "badgeId": "2150868087630596",
+        "placeId": "74215688413234",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Icy Adventures",
+        "gameName": "Kirby's Pie Hike to Heaven",
+        "creator": "@kerbeyuo"
+    },
+    {
+        "badgeId": "2067925881645703",
+        "placeId": "74215688413234",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "Oak Rain",
+        "gameName": "Kirby's Pie Hike to Heaven",
+        "creator": "@kerbeyuo"
+    },
+    {
+        "badgeId": "3121449077844905",
+        "placeId": "18510872004",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Learning the Basics",
+        "gameName": "Climb Mt. Frectonick with Pie [400M]",
+        "creator": "@BlueSphereOfDoom"
+    },
+    {
+        "badgeId": "2603426785530276",
+        "placeId": "18154822735",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "PIE HIKER BORING BADGE!",
+        "gameName": "PIE HIKE TESTING",
+        "creator": "@HeroCreeper42"
+    },
+    {
+        "badgeId": "2203213985607776",
+        "placeId": "128985424534969",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "your did it",
+        "gameName": "Pie hiking tower (unfinished)",
+        "creator": "@monkeyDDC"
+    },
+    {
+        "badgeId": "1817236229139128",
+        "placeId": "113329928916650",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "YOU DID IT !!!",
+        "gameName": "SMALL PIE HIKING GAME !! ^_^",
+        "creator": "@melamer4"
+    },
+    {
+        "badgeId": "143103243356671",
+        "placeId": "71535308050363",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "good night, goodbye",
+        "gameName": "Heavy Feeling",
+        "creator": "@melamer4"
+    },
+    {
+        "badgeId": "138393846301980",
+        "placeId": "107460738144519",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "The Top of The Sky [ TRIAL #1]",
+        "gameName": "Gab's Pie-Hiking Trials",
+        "creator": "@maxgabriel2228"
+    },
+    {
+        "badgeId": "4120725793479014",
+        "placeId": "130342407229462",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "PhD in Pi",
+        "gameName": "Hellish Games",
+        "creator": "@hellomylolthe"
+    },
+    {
+        "badgeId": "2302476059092707",
+        "placeId": "112307263441949",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Getting across it with pie",
+        "gameName": "Everlasting Undaunted Pie Hiking Bridge",
+        "creator": "@Flam3Xz"
+    },
+    {
+        "badgeId": "619979753342060",
+        "placeId": "14834601229",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "1",
+        "badgeName": "Night Hike",
+        "gameName": "High Hike (2024)",
+        "creator": "Hike Development"
+    },
+    {
+        "badgeId": "107579996065104",
+        "placeId": "14834601229",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "The Highest Hike",
+        "gameName": "High Hike (2024)",
+        "creator": "Hike Development"
+    },
+    {
+        "badgeId": "1304145351760118",
+        "placeId": "17592988335",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "A Real Fly Pie Guy",
+        "gameName": "High Pie Fly",
+        "creator": "@RaxRip"
+    },
+    {
+        "badgeId": "539576024995702",
+        "placeId": "17523179808",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "OASIS OF THE WIND",
+        "gameName": "OASIS OF THE WIND",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "1819609673620174",
+        "placeId": "17523179808",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "OASIS OF THE WIND II",
+        "gameName": "OASIS OF THE WIND",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "3930526246439337",
+        "placeId": "17523179808",
+        "isAvailable": "TRUE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "OASIS OF THE WIND III",
+        "gameName": "OASIS OF THE WIND",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "401314329664569",
+        "placeId": "17523179808",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "OASIS OF THE WIND IV",
+        "gameName": "OASIS OF THE WIND",
+        "creator": "@heIIscreen"
+    },
+    {
+        "badgeId": "3940326495947204",
+        "placeId": "91301636690445",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "Finish the Railgun Obby",
+        "gameName": "The True RailGun Obby",
+        "creator": "@Crims0nCrims0n"
+    },
+    {
+        "badgeId": "2263993068352971",
+        "placeId": "91301636690445",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "4",
+        "badgeName": "Finish the HARDCORE Railgun Obby",
+        "gameName": "The True RailGun Obby",
+        "creator": "@Crims0nCrims0n"
+    },
+    {
+        "badgeId": "2967747396735449",
+        "placeId": "121141111474612",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "The blessing of hiking",
+        "gameName": "Pie hiking challenge",
+        "creator": "@rpouhdez"
+    },
+    {
+        "badgeId": "1604681390007655",
+        "placeId": "92704815212535",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "You made it safely.",
+        "gameName": "This Fierce, Harsh Storm",
+        "creator": "@Iotuvq"
+    },
+    {
+        "badgeId": "4077139449669251",
+        "placeId": "121391409664803",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "YOU ARE TOTALLY ALMOST THERE!",
+        "gameName": "you don't wanna see me pie hike",
+        "creator": "@FlowersOnRabbits"
+    },
+    {
+        "badgeId": "299914492734363",
+        "placeId": "121391409664803",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "dude WON!!!",
+        "gameName": "you don't wanna see me pie hike",
+        "creator": "@FlowersOnRabbits"
+    },
+    {
+        "badgeId": "2757758234901820",
+        "placeId": "16054014978",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "pie'd",
+        "gameName": "pie 10k studs for badge",
+        "creator": "@Doritogon303"
+    },
+    {
+        "badgeId": "2886925383902957",
+        "placeId": "79165875297132",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "3",
+        "badgeName": "certified pie hiker of philosophy",
+        "gameName": "pie hike into binah's receding hairline",
+        "creator": "@Cybird111"
+    },
+    {
+        "badgeId": "277706300703838",
+        "placeId": "129119196465909",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "4",
+        "badgeName": "Sinker",
+        "gameName": "The Legendary Swords RPG: Restored",
+        "creator": "@Saltels"
+    },
+    {
+        "badgeId": "1390342607080218",
+        "placeId": "103621453290949",
+        "isAvailable": "TRUE",
+        "isInBadger": "TRUE",
+        "tier": "2",
+        "badgeName": "Ascension",
+        "gameName": "Pie Obby",
+        "creator": "@CoinyDash"
+    },
+    {
+        "badgeId": "2128588095",
+        "placeId": "10935753837",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Iceberg Hiker",
+        "gameName": "Iceberg Pie Hike",
+        "creator": "@MANNITOLS"
+    },
+    {
+        "badgeId": "3970039654192782",
+        "placeId": "18401916983",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Everywhere, Every time, on top the world so vast",
+        "gameName": "PIE TESTING ROOM π",
+        "creator": "@BlueSphereOfDoom"
+    },
+    {
+        "badgeId": "323519880349903",
+        "placeId": "18842719990",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "1",
+        "badgeName": "Frozen Pie",
+        "gameName": "Goldstud (LEGACY)",
+        "creator": "@Snowy_Gaming"
+    },
+    {
+        "badgeId": "2148559046",
+        "placeId": "14031618520",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "Undesired Summit.",
+        "gameName": "18th Checkpoint.",
+        "creator": "@yusuf4434mg"
+    },
+    {
+        "badgeId": "2145332648",
+        "placeId": "13316241382",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "No more, no less",
+        "gameName": "Oneiric",
+        "creator": "Totally original game ideas"
+    },
+    {
+        "badgeId": "3289653190402308",
+        "placeId": "105137384464892",
+        "isAvailable": "FALSE",
+        "isInBadger": "FALSE",
+        "tier": "2",
+        "badgeName": "Beat CoolNe0's Score on Level 1",
+        "gameName": "Pie Hiking Sucks",
+        "creator": "@CoolNe0"
+    }
+]

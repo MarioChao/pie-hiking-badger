@@ -1,5 +1,11 @@
 # Changelogs
 
+## [v1.1.5] Removed main module | 2026/11/30
+
+No longer using `require(<module-id>)` in `RankThresholds`.
+- Instead, the data are directly stored in child module scripts.
+- Should fix the issue where `RankThresholds` sometimes errors when joining a game.
+
 ## [v1.1.4] Backpack UI v1.2.1 | 2026/10/25
 
 Updated backpack ui to v1.2.1, which added mobile support.
